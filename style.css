@@ -1,0 +1,95 @@
+/* style.css */
+
+/* Reset and base styles */
+body {
+  margin: 0;
+  background-color: #000;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* Calculator container */
+.calculator {
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Display screen */
+.display {
+  background-color: #1c1c1c;
+  color: white;
+  font-size: clamp(2rem, 6vw, 3rem);
+  /* Responsive font size */
+  text-align: right;
+  padding: 20px;
+  border-radius: 10px;
+  overflow-x: auto;
+}
+
+/* Button grid */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+/* General button styles */
+.btn {
+  font-size: clamp(1.2rem, 4vw, 1.5rem);
+  /* Responsive font size */
+  padding: clamp(15px, 4vw, 20px);
+  /* Responsive padding */
+  border: none;
+  border-radius: 50%;
+  color: white;
+  background-color: #333;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.btn:active {
+  background-color: #555;
+}
+
+/* Function buttons */
+.function {
+  background-color: #a5a5a5;
+  color: black;
+}
+
+/* Operator buttons */
+.operator {
+  background-color: #ff9500;
+}
+
+/* Zero button spans two columns */
+.zero {
+  grid-column: span 2;
+  border-radius: 40px;
+  text-align: left;
+  padding-left: 30px;
+}
+
+/* Responsive tweaks for very small screens */
+@media screen and (max-width: 350px) {
+  .btn {
+    font-size: 1rem;
+    padding: 12px;
+  }
+
+  .display {
+    font-size: 2rem;
+    padding: 15px;
+  }
+
+  .zero {
+    padding-left: 20px;
+  }
+}

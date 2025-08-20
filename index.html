@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>iPhone Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Calculator container -->
+  <div class="calculator">
+    
+    <!-- Display screen where numbers and results appear -->
+    <div class="display" id="display">0</div>
+
+    <!-- Button grid -->
+    <div class="buttons">
+      <!-- Function buttons (AC, ±, %) -->
+      <!-- onclick calls a JavaScript function when the button is clicked -->
+      <button class="btn function" onclick="clearDisplay()">AC</button>
+      <button class="btn function" onclick="toggleSign()">±</button>
+      <button class="btn function" onclick="percent()">%</button>
+      <button class="btn operator" onclick="setOperator('/')">÷</button>
+
+      <!-- Number buttons -->
+      <button class="btn number" onclick="appendNumber('7')">7</button>
+      <button class="btn number" onclick="appendNumber('8')">8</button>
+      <button class="btn number" onclick="appendNumber('9')">9</button>
+      <button class="btn operator" onclick="setOperator('*')">×</button>
+
+      <button class="btn number" onclick="appendNumber('4')">4</button>
+      <button class="btn number" onclick="appendNumber('5')">5</button>
+      <button class="btn number" onclick="appendNumber('6')">6</button>
+      <button class="btn operator" onclick="setOperator('-')">−</button>
+
+      <button class="btn number" onclick="appendNumber('1')">1</button>
+      <button class="btn number" onclick="appendNumber('2')">2</button>
+      <button class="btn number" onclick="appendNumber('3')">3</button>
+      <button class="btn operator" onclick="setOperator('+')">+</button>
+
+      <!-- Zero button spans two columns -->
+      <button class="btn zero" onclick="appendNumber('0')">0</button>
+      <button class="btn number" onclick="appendDot()">.</button>
+      <button class="btn operator" onclick="calculate()">=</button>
+    </div>
+  </div>
+
+  <!-- Link to external JavaScript file for functionality -->
+  <script src="script.js"></script>
+</body>
+</html>
+
